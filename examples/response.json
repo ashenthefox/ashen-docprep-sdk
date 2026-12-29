@@ -1,0 +1,48 @@
+{
+  "version": "1.2.1",
+  "untrustedContent": true,
+  "scope": "main",
+  "extraction": {
+    "strategy": "main",
+    "requestedScope": "main"
+  },
+  "metadata": {
+    "title": "Sample documentation",
+    "description": "Fictional integration guide",
+    "language": "en",
+    "canonical": "https://example.com/docs",
+    "author": null,
+    "openGraph": {},
+    "publishedTime": null
+  },
+  "text": "Quickstart\n\nSend HTML to turn it into structured content.\n\n- Extract metadata\n- Prepare AI chunks\n\nRead API docs",
+  "markdown": "# Quickstart\n\nSend HTML to turn it into **structured content**.\n\n- Extract metadata\n- Prepare AI chunks\n\n[Read API docs](<https://example.com/api>)",
+  "headings": [
+    {
+      "level": 1,
+      "text": "Quickstart"
+    }
+  ],
+  "links": [
+    {
+      "url": "https://example.com/api",
+      "text": "Read API docs"
+    }
+  ],
+  "chunks": [
+    {
+      "index": 0,
+      "start": 0,
+      "end": 112,
+      "text": "Quickstart\n\nSend HTML to turn it into structured content.\n\n- Extract metadata\n- Prepare AI chunks\n\nRead API docs"
+    }
+  ],
+  "sha256": "76e92ad6d329ba3e3ea9fcc1740ea19efe22698bee779f367f3e6c31d99c18cc",
+  "stats": {
+    "inputBytes": 444,
+    "textCharacters": 112,
+    "words": 19,
+    "chunkCount": 1
+  },
+  "warnings": []
+}

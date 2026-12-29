@@ -1,0 +1,6 @@
+{
+  "html": "<!doctype html><html lang=\"en\"><head><title>Sample documentation</title><meta name=\"description\" content=\"Fictional integration guide\"><link rel=\"canonical\" href=\"/docs\"></head><body><nav>Navigation</nav><main><h1>Quickstart</h1><p>Send HTML to turn it into <strong>structured content</strong>.</p><ul><li>Extract metadata</li><li>Prepare AI chunks</li></ul><p><a href=\"/api\">Read API docs</a></p><script>ignored()</script></main></body></html>",
+  "baseUrl": "https://example.com",
+  "chunkSize": 512,
+  "overlap": 64
+}
